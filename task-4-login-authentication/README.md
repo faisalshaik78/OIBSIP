@@ -1,19 +1,15 @@
 # Login & Registration System
 
-A full-stack authentication project built to practice user registration, login, session management, password hashing, protected routes, and logout.
+A learning project built with **Node.js and Express** to practice user registration, login, session handling, and protected routes.
 
 ## Features
 
-- User registration
-- Password validation
-- Duplicate username/email checks
-- Login with username or email
-- Generic invalid-credentials error
-- Server-side session management
-- Protected dashboard route
-- Logout and session destruction
+- User registration and login
+- Input and password validation
 - Password hashing with bcrypt
-- Client-side and server-side form validation
+- Session-based authentication
+- Protected dashboard access
+- Logout and session destruction
 
 ## Tech Stack
 
@@ -21,66 +17,37 @@ A full-stack authentication project built to practice user registration, login, 
 - Express.js
 - express-session
 - bcrypt
-- HTML5
-- CSS3
-- JavaScript
-- JSON file storage
-
-## Project Structure
-
-```text
-login-register/
-├── server.js
-├── data/
-│   └── users.json
-└── public/
-    ├── register.html
-    ├── login.html
-    ├── dashboard.html
-    ├── css/
-    │   └── style.css
-    └── js/
-        └── ...
-```
-
-## How It Works
-
-The application checks the user's session before serving the protected dashboard. If there is no valid session, the request is redirected to the login page.
-
-Passwords are hashed with bcrypt before being stored. The application does not store plain-text passwords.
+- HTML, CSS and JavaScript
 
 ## Run Locally
 
-```bash
-npm install
-npm start
-```
+1. Install [Node.js](https://nodejs.org/).
+2. Open a terminal in this folder.
+3. Install dependencies and start the server:
 
-Then open:
+   ```bash
+   npm install
+   npm start
+   ```
 
-```text
-http://localhost:3000
-```
+4. Open `http://localhost:3000` in your browser.
+
+## Project Structure
+
+The project includes the Express server, frontend files in the `public` folder, and the npm package files.
 
 ## What I Practiced
 
-- Building authentication flows with Express
-- Working with sessions and cookies
-- Password hashing with bcrypt
-- Protecting server-side routes
+- Creating registration and login flows
 - Validating user input
-- Connecting frontend forms to backend APIs
+- Hashing passwords with bcrypt
+- Managing sessions with Express
+- Restricting access to protected pages
 
-## Security Notes
+## Security Note
 
-This is a learning project.
-
-- The session secret should be stored in an environment variable in production.
-- JSON file storage is suitable for this demonstration; production applications should use a proper database such as MongoDB or PostgreSQL.
-- Additional production security measures such as HTTPS, rate limiting, CSRF protection, and secure cookie configuration should be added before deployment.
+This is a practice project, not a production-ready authentication service. Use fictional test credentials only. Before production use, configure a strong session secret through environment variables, secure cookies over HTTPS, rate limiting, CSRF protection, and persistent database storage.
 
 ## Author
 
-**SHAIK FAISAL**
-
-[GitHub](https://github.com/faisalshaik78)
+**Shaik Faisal** · [GitHub](https://github.com/faisalshaik78)
